@@ -90,7 +90,7 @@ def summarize_and_plot(df, csv_out="waste_recovery_logs.csv", img_out="waste_rec
     fig, axes = plt.subplots(1, 2, figsize=(12, 5.2))
 
     # Left Panel: Landfill Diversion Rate by Urban Zone
-    short_zones = [z.split(" - ")[1] for z in zone_summary.index]
+    short_zones = [z.split(" - ")[1].replace(" ", "\n") for z in zone_summary.index]
     bars = axes[0].bar(short_zones, zone_summary["Diversion Rate (%)"], color="#2e7d32", alpha=0.85)
     axes[0].set_ylim(0, 80)
     axes[0].set_ylabel("Landfill Diversion Rate (%)")
