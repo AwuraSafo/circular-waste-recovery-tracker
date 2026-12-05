@@ -2,6 +2,7 @@
 
 A Python data analytics and visualization pipeline for tracking municipal solid waste streams, landfill diversion performance, and greenhouse gas (`CO2e`) reductions across urban and peri-urban collection zones.
 
+
 ## Overview
 
 Rapidly urbanizing municipalities often lack granular, zone-level visibility into how much recoverable waste is diverted from landfills versus lost as residual waste. This tool models 12 weeks of multi-zone collection logs across four distinct urban profiles (`Commercial Core`, `Peri-Urban North`, `Residential East`, and `Market Hub`), quantifying material recovery rates across organic compost, plastics, metals, and paper alongside estimated carbon savings.
