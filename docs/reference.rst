@@ -1,7 +1,6 @@
 Reference
 =========
 
-
 Input Data Schema
 -----------------
 
